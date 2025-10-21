@@ -19,6 +19,7 @@ public class TowerMenuControl : MonoBehaviour
             if (_isActive == value) return;
             _isActive = value;
             gameObject.SetActive(_isActive);
+            Debug.Log(gameObject.activeSelf);
         }
     }
     public Tile selectedTile
@@ -65,7 +66,7 @@ public class TowerMenuControl : MonoBehaviour
 
     public void UpdateTowerCardEnable()
     {
-        for (int i = 0; i < transform.childCount; i++)
+        for (int i = 1; i < transform.childCount; i++)
         {
             TowerCard towerCard = transform.GetChild(i).GetComponent<TowerCard>();
             towerCard.IsEnable = CoinController.Instance.Coin >= towerCard.tower.price;

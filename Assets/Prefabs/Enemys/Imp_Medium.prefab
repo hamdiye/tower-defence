@@ -54,6 +54,9 @@ MonoBehaviour:
   LevelControl: {fileID: 0}
   SplineComputer: {fileID: 0}
   Speed: 0
+  Damage: 0
+  WaveControl: {fileID: 0}
+  WaveIndex: 0
   HealthBar: {fileID: 0}
 --- !u!114 &-5182314667381319328
 MonoBehaviour:
@@ -175,7 +178,7 @@ Animator:
   m_GameObject: {fileID: 901125344294244372}
   m_Enabled: 1
   m_Avatar: {fileID: 0}
-  m_Controller: {fileID: 9100000, guid: 9db3a04910fb343c9a03d1676fd418d1, type: 2}
+  m_Controller: {fileID: 9100000, guid: eb5213090f1444e078914dd1cde0ba23, type: 2}
   m_CullingMode: 0
   m_UpdateMode: 0
   m_ApplyRootMotion: 0
@@ -212,7 +215,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   Health: 0
   HealthBarPrefab: {fileID: 3310901139160808685, guid: ae49a5ab0540440f48aa9fd7b73da734, type: 3}
-  CanvasController: {fileID: 0}
+  Reward: 0
 --- !u!136 &3148488336637012046
 CapsuleCollider:
   m_ObjectHideFlags: 0

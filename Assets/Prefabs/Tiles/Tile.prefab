@@ -27,7 +27,7 @@ Transform:
   m_GameObject: {fileID: 7851591011000050232}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -3.4561791, y: -3.266923, z: 2.3370516}
+  m_LocalPosition: {x: 0, y: -0.01, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -72,7 +72,6 @@ MonoBehaviour:
   - TileType: 5
     Prefabs:
     - {fileID: 4904848728289721248, guid: bdc1adcb4027b436d92cb862409992d3, type: 3}
-  CanvasController: {fileID: 0}
   towerData_SO: {fileID: 11400000, guid: bde63e3aea477449ab253e206a681a1d, type: 2}
 --- !u!65 &7811266029779946985
 BoxCollider:
@@ -93,8 +92,8 @@ BoxCollider:
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 3
-  m_Size: {x: 1, y: 1, z: 1}
-  m_Center: {x: 0, y: 0, z: 0}
+  m_Size: {x: 2.0138814, y: 1.0177315, z: 2.0232842}
+  m_Center: {x: -0.0019418001, y: 0.5076192, z: 0.014070392}
 --- !u!1001 &6008753314109492683
 PrefabInstance:
   m_ObjectHideFlags: 0

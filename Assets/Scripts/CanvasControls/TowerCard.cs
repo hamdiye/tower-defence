@@ -9,7 +9,6 @@ public class TowerCard : MonoBehaviour
     public Tower tower;
     public Tile tile;
     public TowerMenuControl towerMenuControl;
-    public GameObject prefab;
     private bool _isEnable;
     
     public bool IsEnable
@@ -35,6 +34,7 @@ public class TowerCard : MonoBehaviour
     }
     public void AddTowerButton()
     {
+        Debug.Log("Add Tower Button");
         towerMenuControl.isActive = false;
         tile.BuildTower(towerType);
         towerMenuControl.UpdateTowerCardEnable();

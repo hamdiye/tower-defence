@@ -1,11 +1,13 @@
 using System.Collections;
 using System.Collections.Generic;
+using Unity.VisualScripting;
 using UnityEngine;
 
 public class Camera : MonoBehaviour
 {
     public GameObject Environment;
-
+    public GameObject LevelControl;
+    public Transform MainCamera;
     // Start is called before the first frame update
     void Start()
     {
@@ -20,6 +22,7 @@ public class Camera : MonoBehaviour
     public void SetCameraPosition()
     {
         Environment = GameObject.Find("Environment");
+        LevelControl = GameObject.Find("LevelControl");
         Bounds bounds = new Bounds();
         Renderer[] renderers = Environment.GetComponentsInChildren<Renderer>();
 
@@ -29,14 +32,10 @@ public class Camera : MonoBehaviour
         }
 
         Vector3 center = bounds.center;
+        transform.position = center;
 
-        float size = Mathf.Max(bounds.size.x, bounds.size.z);
-        float height = size * 1.5f;
-
-        float cameraDistance = size * 1f; // Grid'den ne kadar uzak
-        gameObject.transform.position = new Vector3(center.x, height, center.z - cameraDistance);
-
-        // Kamerayı grid merkezine baktır
-        gameObject.transform.LookAt(new Vector3(center.x, 0, center.z));
+        int environmentWidth = LevelControl.GetComponent<LevelControl>().width;
+        int mainCameraZ = environmentWidth * 2 * -4;
+        MainCamera.localPosition = new Vector3(MainCamera.localPosition.x, MainCamera.localPosition.y, mainCameraZ);
     }
 }

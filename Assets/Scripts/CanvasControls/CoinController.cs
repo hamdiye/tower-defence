@@ -4,7 +4,7 @@ using UnityEngine;
 
 public class CoinController : MonoBehaviour
 {
-    
+
     [SerializeField]
     private float _coin;
     public float Coin
@@ -13,6 +13,7 @@ public class CoinController : MonoBehaviour
         set
         {
             _coin = value;
+            UIMethodUpdates();
         }
     }
     public static CoinController Instance;
@@ -45,7 +46,13 @@ public class CoinController : MonoBehaviour
     {
         _coin -= spendCoin;
         _coin += rewardCoin;
+        Coin = _coin;
+    }
+
+    public void UIMethodUpdates()
+    {
         CanvasController.Instance.CoinUIUpdate(_coin);
         CanvasController.Instance.TowerSelectPanel.UpdateTowerCardEnable();
     }
+    
 }

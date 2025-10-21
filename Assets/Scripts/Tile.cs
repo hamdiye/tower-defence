@@ -3,7 +3,9 @@ using System.Collections.Generic;
 using System.Linq;
 using Sirenix.OdinInspector;
 using Sirenix.Utilities;
+using Unity.VisualScripting;
 using UnityEngine;
+using UnityEngine.EventSystems;
 
 [System.Serializable]
 public enum TileType { Water, Way, Grass, SpawnPoint, Tree, EndPoint }
@@ -58,11 +60,14 @@ public class Tile : MonoBehaviour
             if (Physics.Raycast(ray, out hit))
             {
                 TileType type = hit.collider.gameObject.GetComponent<Tile>().Type;
-                if (type == TileType.Grass || type == TileType.Tree)
+                if (!CanvasController.Instance.TowerSelectPanel.isActive)
                 {
-                    Vector3 posi = UnityEngine.Camera.main.WorldToScreenPoint(hit.collider.gameObject.transform.position);
-                    CanvasController.Instance.TowerSelectPanel.gameObject.transform.position = posi;
-                    CanvasController.Instance.TowerSelectionMenuTrigger(hit.collider.gameObject.GetComponent<Tile>());
+                    if (type == TileType.Grass || type == TileType.Tree)
+                    {
+                        Vector3 posi = UnityEngine.Camera.main.WorldToScreenPoint(hit.collider.gameObject.transform.position);
+                        CanvasController.Instance.TowerSelectPanel.gameObject.transform.position = posi;
+                        CanvasController.Instance.TowerSelectionMenuTrigger(hit.collider.gameObject.GetComponent<Tile>());
+                    }
                 }
             }
         }

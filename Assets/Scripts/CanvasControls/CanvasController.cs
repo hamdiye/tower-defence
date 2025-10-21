@@ -41,6 +41,9 @@ public class CanvasController : MonoBehaviour
         HealthCount.text = "100";
         WaveCount.text = WaveControl.WaveDatas.Count.ToString();
         HealthImage.fillAmount = 1;
+        UpdateWaveText(0);
+        TowerSelectPanel.isActive = false;
+        TowerSelectPanel.selectedTile = null;
     }
     public void StartButtonClick()
     {
