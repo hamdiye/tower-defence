@@ -38,7 +38,7 @@ public class EnemyMoveControl : MonoBehaviour
         follower.motion.offset = new Vector3(Random.Range(-0.5f, 0.5f), 0, 0);
         follower.onEndReached += EndPointControl;
         follower.onMotionApplied += OnMove;
-        GetComponent<EnemyAnimationControl>().WalkAnimation(true);
+        // GetComponent<EnemyAnimationControl>().WalkAnimation(true);
 
     }
     public void OnMove()

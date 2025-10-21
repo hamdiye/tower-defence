@@ -11,11 +11,10 @@ GameObject:
   - component: {fileID: 7951244762293471627}
   - component: {fileID: 3014876778704869558}
   - component: {fileID: 1319710742685144335}
-  - component: {fileID: -5563095453750617503}
-  - component: {fileID: -1902860836609374943}
   - component: {fileID: -8628693958810425202}
   - component: {fileID: 1194037868284210234}
   - component: {fileID: -3720558284467141744}
+  - component: {fileID: -6580245187112437568}
   m_Layer: 0
   m_Name: Spike_Medium
   m_TagString: Untagged
@@ -54,6 +53,9 @@ MonoBehaviour:
   LevelControl: {fileID: 0}
   SplineComputer: {fileID: 0}
   Speed: 0
+  Damage: 0
+  WaveControl: {fileID: 0}
+  WaveIndex: 0
   HealthBar: {fileID: 0}
 --- !u!114 &1319710742685144335
 MonoBehaviour:
@@ -165,39 +167,6 @@ MonoBehaviour:
   _unityOnBeginningReached:
     m_PersistentCalls:
       m_Calls: []
---- !u!95 &-5563095453750617503
-Animator:
-  serializedVersion: 5
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 901125344294244372}
-  m_Enabled: 1
-  m_Avatar: {fileID: 0}
-  m_Controller: {fileID: 9100000, guid: 9db3a04910fb343c9a03d1676fd418d1, type: 2}
-  m_CullingMode: 0
-  m_UpdateMode: 0
-  m_ApplyRootMotion: 0
-  m_LinearVelocityBlending: 0
-  m_StabilizeFeet: 0
-  m_WarningMessage: 
-  m_HasTransformHierarchy: 1
-  m_AllowConstantClipSamplingOptimization: 1
-  m_KeepAnimatorStateOnDisable: 0
-  m_WriteDefaultValuesOnDisable: 0
---- !u!114 &-1902860836609374943
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 901125344294244372}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 6c1b2d689e6e54e1d960950638e855b6, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
 --- !u!114 &-8628693958810425202
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -212,7 +181,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   Health: 0
   HealthBarPrefab: {fileID: 3310901139160808685, guid: ae49a5ab0540440f48aa9fd7b73da734, type: 3}
-  CanvasController: {fileID: 0}
+  Reward: 0
 --- !u!136 &1194037868284210234
 CapsuleCollider:
   m_ObjectHideFlags: 0
@@ -263,6 +232,21 @@ Rigidbody:
   m_Interpolate: 0
   m_Constraints: 0
   m_CollisionDetection: 0
+--- !u!111 &-6580245187112437568
+Animation:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 901125344294244372}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Animation: {fileID: 3004728036784378693, guid: c565ff15b85e36444ab06f2abceed5e6, type: 3}
+  m_Animations: []
+  m_WrapMode: 0
+  m_PlayAutomatically: 1
+  m_AnimatePhysics: 0
+  m_CullingType: 0
 --- !u!1001 &3682883322493158939
 PrefabInstance:
   m_ObjectHideFlags: 0

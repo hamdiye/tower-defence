@@ -11,11 +11,11 @@ GameObject:
   - component: {fileID: 7951244762293471627}
   - component: {fileID: 3482241010582244323}
   - component: {fileID: -5182314667381319328}
-  - component: {fileID: 9046388723801195438}
   - component: {fileID: 2921735064100408944}
   - component: {fileID: -6176754609527886218}
   - component: {fileID: 3148488336637012046}
   - component: {fileID: -1072495559293816953}
+  - component: {fileID: 3863532083874100670}
   m_Layer: 0
   m_Name: Imp_Medium
   m_TagString: Untagged
@@ -168,27 +168,6 @@ MonoBehaviour:
   _unityOnBeginningReached:
     m_PersistentCalls:
       m_Calls: []
---- !u!95 &9046388723801195438
-Animator:
-  serializedVersion: 5
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 901125344294244372}
-  m_Enabled: 1
-  m_Avatar: {fileID: 0}
-  m_Controller: {fileID: 9100000, guid: eb5213090f1444e078914dd1cde0ba23, type: 2}
-  m_CullingMode: 0
-  m_UpdateMode: 0
-  m_ApplyRootMotion: 0
-  m_LinearVelocityBlending: 0
-  m_StabilizeFeet: 0
-  m_WarningMessage: 
-  m_HasTransformHierarchy: 1
-  m_AllowConstantClipSamplingOptimization: 1
-  m_KeepAnimatorStateOnDisable: 0
-  m_WriteDefaultValuesOnDisable: 0
 --- !u!114 &2921735064100408944
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -266,6 +245,21 @@ Rigidbody:
   m_Interpolate: 0
   m_Constraints: 0
   m_CollisionDetection: 0
+--- !u!111 &3863532083874100670
+Animation:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 901125344294244372}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Animation: {fileID: -651190491578425066, guid: 575048d3209c7eb45b8b47899b820115, type: 3}
+  m_Animations: []
+  m_WrapMode: 0
+  m_PlayAutomatically: 1
+  m_AnimatePhysics: 0
+  m_CullingType: 0
 --- !u!1001 &2038385522805172481
 PrefabInstance:
   m_ObjectHideFlags: 0
